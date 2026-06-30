@@ -10,7 +10,7 @@
   libx11,
   libxau,
   libxcb,
-  libxdamage,
+  libxdamage ? xorg.libXdamage,
   libxdmcp,
   libxext,
   libxfixes,
@@ -23,6 +23,7 @@
   stdenv,
   systemdMinimal,
   wayland,
+  xorg,
   zlib,
   zstd,
 }:
